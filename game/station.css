@@ -1,0 +1,63 @@
+*{box-sizing:border-box}
+:root{--ink:#102f47;--cream:#fffae9;--blue:#1266c2;--gold:#ffbf32}
+body{margin:0;background:#eae6d1;color:var(--ink);font: bold 16px Arial,sans-serif;overflow:hidden}
+main{position:absolute;left:50%;top:50%;width:1240px;height:830px;padding:0 20px;background:radial-gradient(#1745631a 1px,transparent 1px) 0 0/9px 9px,#f3efde;user-select:none}
+svg{stroke-linecap:round;stroke-linejoin:round;text-anchor:middle}
+header,.brand,.round,#order,.strip,footer,#relays,#hold,.profile,.stats,button,.command{display:flex;align-items:center;gap:10px}
+header{height:85px}
+.brand{font:italic 1000 37px Arial;letter-spacing:-2px;margin-right:auto;gap:7px;-webkit-text-stroke:1px}
+.brand svg{width:55px;margin-right:5px}
+i{color:#008694}
+.round,label,.strip,footer,#order,.stats,#hold,#relays,kbd{font:900 14px 'Courier New',monospace;letter-spacing:.6px}
+.round strong{font:bold 30px Arial;letter-spacing:-1px}
+#order{margin:0 15px;padding:0 22px;border-inline:2px solid #102f4744;gap:6px}
+#order svg{width:42px;border-radius:10px;background:#f7cfc2;padding:3px}
+#order span:nth-child(-n+2) svg{background:#b3e9f4}
+#order span .current{outline:3px solid var(--ink);background:#ffdb66!important}
+.spent{opacity:.45}
+button{border:2px solid var(--ink);border-radius:10px;box-shadow:0 3px var(--ink);color:inherit;background:var(--cream);font:bold 17px Arial;cursor:pointer;justify-content:center;height:45px}
+button:hover:enabled{filter:brightness(1.06);transform:translateY(-1px)}
+button:active:enabled{transform:translateY(2px);box-shadow:none}
+button:disabled{opacity:.46;cursor:default}
+header button{width:43px;height:42px;font-size:24px}
+#sound svg{width:26px}
+section{display:grid;grid-template-columns:866px 316px;gap:18px;height:698px}
+#left,article{border-radius:17px;border:3px solid var(--ink);overflow:hidden;background:var(--cream);box-shadow:0 4px var(--ink)}
+#left{background:var(--ink);color:white}
+.strip{height:35px;justify-content:space-between;padding:0 16px;letter-spacing:1.7px}
+#phase{color:#6bf2da}
+#chart{display:block;width:860px;height:620px;cursor:crosshair;font-weight:900;fill:#103f59;font-size:15px}
+#chart g{pointer-events:none}
+.sticker{filter:drop-shadow(0px 2px 0px #ffffff) drop-shadow(0px -1px 0px #fff) drop-shadow(0px 3px 2px #06314c77)}
+#status{height:37px;text-align:center;line-height:37px;color:#ffefb0}
+aside{display:flex;flex-direction:column;gap:15px}
+article{padding:17px 18px}
+label{color:#426275;letter-spacing:1.4px}
+h2{margin:5px 0 11px;font-size:24px;letter-spacing:-.9px}
+#relays>div{background:#f5e6bd;flex:1;padding:7px;border-radius:7px;display:flex;align-items:center;gap:8px}
+#relays b{display:inline-grid;place-items:center;width:24px;height:24px;background:var(--ink);border-radius:5px;color:white}
+#relays .live{background:#7aebc5}
+#hold{margin-top:13px;letter-spacing:0}
+#hold span{flex:1;height:10px;background:#dcdac9;border-radius:4px}
+#hold .live{background:#00ab84}
+#panel{flex:1;position:relative}
+.profile{margin-top:9px}
+.profile svg{width:82px;background:repeating-linear-gradient(-45deg,#bce9f4 0 6px,#d4f6f9 6px 12px);border-radius:12px;border:2px solid}
+h1{font-size:32px;margin:0;letter-spacing:-1.5px}
+.profile small{color:#1266c2;font-size:15px}
+.stats{justify-content:space-between;letter-spacing:0;padding:12px 0;border-bottom:2px dashed #ccc9b9;margin-bottom:13px}
+.command{width:100%;padding:0 12px;margin:10px 0;text-align:left}
+.command svg{width:23px}
+kbd{margin-left:auto;border:1px solid;border-radius:4px;padding:2px 5px;font-size:13px}
+.active{background:#166bd2;color:white}
+#panel p{font: bold 15px/1.35 Arial;margin:15px 0 0;color:#395368}
+#end{height:62px;font-size:23px;background:var(--gold);border:3px solid var(--ink);box-shadow:0 4px var(--ink);padding:0 18px;border-radius:14px}
+footer{height:47px;font-size:14px;letter-spacing:0;gap:21px}
+footer div{flex:1}
+#veil{position:absolute;inset:0;background:#05264299;backdrop-filter:blur(3px);place-items:center}
+#veil:not([hidden]){display:grid}
+#modal{width:500px;text-align:center;padding:30px;line-height:1.5}
+#modal svg{width:100px}
+#modal button{background:var(--gold);padding:0 22px;margin:12px auto}
+#modal h1{font-size:42px}
+#modal p{text-align:left;font-weight:500}

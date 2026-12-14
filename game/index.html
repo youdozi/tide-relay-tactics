@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tide Relay • Estuary Patrol</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="station.css">
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="29" fill="#112f46"/><circle cx="35" cy="20" r="10" fill="#ffbf32"/><path d="M7 34Q20 12 33 29T55 28Q48 49 29 36T7 34M13 42Q22 34 33 42T48 43Q34 58 13 42" fill="#58e3d5"/></svg>TIDE <i>RELAY</i></div>
+<div class="round">ROUND <strong id="round"></strong> / 10</div>
+<div id="order"></div>
+<button id="help" title="Field guide (?)">?</button>
+<button id="sound" title="Toggle audio"></button>
+<button id="reset" title="Restart (R)">↻</button>
+</header>
+<section>
+<div id="left">
+<div class="strip"><b>✦ &nbsp; KESTREL ESTUARY</b><span id="phase"></span></div>
+<svg id="chart" viewBox="-30 -30 860 620" aria-label="Kestrel Estuary tactical grid">
+<g id="terrain"></g><g id="overlay"></g><g id="units"></g><g id="focus"></g>
+</svg>
+<div id="status" aria-live="polite"></div>
+</div>
+<aside>
+<article>
+<label>MISSION OBJECTIVE</label>
+<h2>Restore both relays</h2>
+<div id="relays"></div>
+<div id="hold"></div>
+</article>
+<article id="panel"></article>
+<button id="end">End turn <span>➜</span><kbd>E</kbd></button>
+</aside>
+</section>
+<footer><b>MAP KEY</b><span>▧ &nbsp; Island · blocked</span><span>≋ &nbsp; Current · 2 move</span><span>◆ &nbsp; Relay</span><span>◉ &nbsp; Sentry</span><div></div>1 / 2 Select &nbsp; · &nbsp; Arrows + Enter &nbsp; · &nbsp; Esc Cancel</footer>
+<div id="veil" hidden><article id="modal"></article></div>
+</main>
+<script src="tactics.js"></script>
+<script src="fleet.js"></script>
+<script src="chart.js"></script>
+<script src="command.js"></script>
+</body>
+</html>
